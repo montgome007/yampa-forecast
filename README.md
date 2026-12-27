@@ -9,4 +9,4 @@ Hourly weather readings and forecasts for Steamboat, Hayden, Oak Creek, Yampa an
 
 Forecast data: Open-Meteo.com (CC BY 4.0), from NOAA, ECMWF and Environment Canada. Airport history: Iowa Environmental Mesonet.
 
-`site/weather.js` and `site/snow.js` are the live code for yampavalleyguides.com/weather and /snow. A change here reaches the site within minutes, so test first.
+`site/page.js` is the live code for yampavalleyguides.com/weather. A change here reaches the site within minutes, so test first.
