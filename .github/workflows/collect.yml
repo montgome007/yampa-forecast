@@ -4,7 +4,7 @@ on:
     - cron: "17 * * * *"
   workflow_dispatch:
   push:
-    paths: [collect.py, score.py, .github/workflows/collect.yml]
+    paths: [collect.py, score.py, snow.py, .github/workflows/collect.yml]
 permissions:
   contents: write
 concurrency:
@@ -20,6 +20,9 @@ jobs:
       - name: Score
         continue-on-error: true
         run: python3 score.py
+      - name: Snow
+        continue-on-error: true
+        run: python3 snow.py
       - name: Save
         run: |
           git config user.name "weather-collector"
