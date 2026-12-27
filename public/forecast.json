@@ -1,0 +1,159 @@
+{
+ "issued": "2026-12-27T04:59:50Z",
+ "towns": {
+  "steamboat": [
+   {
+    "day": "2026-12-26",
+    "high": 28,
+    "high_miss": 2.4
+   },
+   {
+    "day": "2026-12-27",
+    "low": 12,
+    "low_miss": 4.0,
+    "high": 29,
+    "high_miss": 2.4
+   },
+   {
+    "day": "2026-12-28",
+    "low": 7,
+    "low_miss": 3.9,
+    "high": 34,
+    "high_miss": 2.5
+   },
+   {
+    "day": "2026-12-29",
+    "low": 14,
+    "low_miss": 4.0,
+    "high": 36,
+    "high_miss": 2.8
+   },
+   {
+    "day": "2026-12-30",
+    "low": 12,
+    "low_miss": 4.1,
+    "high": 38,
+    "high_miss": 3.1
+   },
+   {
+    "day": "2026-12-31",
+    "low": 21,
+    "low_miss": 4.5,
+    "high": 43,
+    "high_miss": 3.3
+   },
+   {
+    "day": "2027-01-01",
+    "low": 26,
+    "low_miss": 4.8,
+    "high": 46,
+    "high_miss": 3.7
+   },
+   {
+    "day": "2027-01-02",
+    "low": 26,
+    "low_miss": 5.7,
+    "high": 42,
+    "high_miss": 4.0
+   },
+   {
+    "day": "2027-01-03",
+    "low": 22,
+    "low_miss": 5.4,
+    "high": 33,
+    "high_miss": 4.5
+   },
+   {
+    "day": "2027-01-04",
+    "low": 17,
+    "low_miss": 5.1,
+    "high": 33,
+    "high_miss": 4.9
+   },
+   {
+    "day": "2027-01-05",
+    "low": 17,
+    "low_miss": 6.8,
+    "high": 34,
+    "high_miss": 5.0
+   }
+  ],
+  "hayden": [
+   {
+    "day": "2026-12-26",
+    "high": 31,
+    "high_miss": 2.1
+   },
+   {
+    "day": "2026-12-27",
+    "low": 13,
+    "low_miss": 2.4,
+    "high": 31,
+    "high_miss": 2.1
+   },
+   {
+    "day": "2026-12-28",
+    "low": 7,
+    "low_miss": 2.6,
+    "high": 33,
+    "high_miss": 2.3
+   },
+   {
+    "day": "2026-12-29",
+    "low": 13,
+    "low_miss": 2.6,
+    "high": 36,
+    "high_miss": 2.5
+   },
+   {
+    "day": "2026-12-30",
+    "low": 13,
+    "low_miss": 3.0,
+    "high": 39,
+    "high_miss": 2.9
+   },
+   {
+    "day": "2026-12-31",
+    "low": 23,
+    "low_miss": 3.2,
+    "high": 43,
+    "high_miss": 3.3
+   },
+   {
+    "day": "2027-01-01",
+    "low": 25,
+    "low_miss": 3.7,
+    "high": 45,
+    "high_miss": 3.8
+   },
+   {
+    "day": "2027-01-02",
+    "low": 26,
+    "low_miss": 4.7,
+    "high": 42,
+    "high_miss": 3.9
+   },
+   {
+    "day": "2027-01-03",
+    "low": 24,
+    "low_miss": 5.0,
+    "high": 35,
+    "high_miss": 4.4
+   },
+   {
+    "day": "2027-01-04",
+    "low": 20,
+    "low_miss": 4.9,
+    "high": 33,
+    "high_miss": 4.7
+   },
+   {
+    "day": "2027-01-05",
+    "low": 18,
+    "low_miss": 6.2,
+    "high": 35,
+    "high_miss": 5.2
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+id,source,name,lat,lon,elev_ft,miles
+nws:CO102,nws,040W13445RWS1RHS at Mt Werner Rd,40.45926,-106.82231,6782.0,1.8
+nws:CSU81,nws,Clark,40.7043,-106.934,7221.0,0.8
+nws:KCAG,nws,Craig-Moffat Airport,40.49297,-107.52394,6181.0,14.0
+nws:KHDN,nws,"Hayden, Yampa Valley Airport",40.48333,-107.21667,6601.0,2.3
+nws:KSBS,nws,Steamboat Springs,40.5153,-106.86767,6890.0,2.8
+nws:STORM,nws,Storm Peak Laboratory,40.455111,-106.74428,10531.0,5.0
+snotel:1033:CO:SNTL,snotel,Zirkel,40.79492,-106.59544,9320.0,18.0
+snotel:1061:CO:SNTL,snotel,Bear River,40.06152,-107.00948,9100.0,8.2
+snotel:1252:CO:SNTL,snotel,Elkhead Divide,40.79637,-107.10113,8780.0,11.4
+snotel:408:CO:SNTL,snotel,Columbine,40.39591,-106.60437,9170.0,13.4
+snotel:426:CO:SNTL,snotel,Crosho,40.16749,-107.05769,8960.0,8.0
+snotel:457:CO:SNTL,snotel,Dry Lake,40.5337,-106.7814,8240.0,4.3
+snotel:467:CO:SNTL,snotel,Elk River,40.84758,-106.96861,8710.0,10.1
+snotel:607:CO:SNTL,snotel,Lynx Pass,40.07832,-106.67095,8910.0,13.6
+snotel:709:CO:SNTL,snotel,Rabbit Ears,40.36735,-106.74118,9390.0,9.4
+snotel:825:CO:SNTL,snotel,Tower,40.5374,-106.67655,10610.0,8.9
+snotel:913:CO:SNTL,snotel,Buffalo Park,40.22838,-106.5962,9240.0,17.3
+snotel:940:CO:SNTL,snotel,Lost Dog,40.81557,-106.74833,9350.0,11.7
