@@ -234,18 +234,18 @@ const sum=(m,a,b)=>{let s=0,n=0;for(const [t,v] of m)if(t>=a){if(b>t){s+=v;n++}}
 const pick=(m,a,b,f)=>{const v=[];for(const [t,x] of m)if(t>=a){if(b>t)v.push(x)}return v.length?f(...v):null};
 const F=c=>c==null?"–":Math.round(c*9/5+32)+"°",mph=k=>k==null?"–":Math.round(k*.621371)+" mph";
 async function timeline(){
-const [d,f]=await Promise.allSettled([depth,forecast]);const tower=d.value?.["825:CO:SNTL"],up=f.value?.[2],bars=[];
-for(let n=-9;7>n;n++){const k=shift(today,n),a=midnight(k),b=midnight(shift(k,1));let was=null,will=null;
+const [d,f]=await Promise.allSettled([depth,forecast]);const tower=d.value?.["825:CO:SNTL"],up=f.value?.[2],seven=[];
+for(let n=-4;7>n;n++){const k=shift(today,n),a=midnight(k),b=midnight(shift(k,1));let was=null,will=null;
 if(tower){if(1>n){const s=at(tower,a),e=n?at(tower,b):at(tower,newest(tower));if(s!=null){if(e!=null)was=Math.max(0,Math.round(e-s))}}}
-if(up){if(n>=0)will=sum(up.snow,Math.max(a,Date.now()),b)}bars.push({k,n,was,will})}
+if(up){if(n>=0)will=sum(up.snow,Math.max(a,Date.now()),b)}seven.push({k,n,was,will})}
+const bars=seven.filter(b=>6>b.n); // the chart shows five days each way; the headline looks one day further
 const total=(x,g)=>{const v=bars.filter(g).map(b=>b[x]).filter(v=>v!=null);return v.length?v.reduce((s,y)=>s+y,0):null};
 $("#yvs-past").textContent=inch(total("was",b=>b.n>-5));$("#yvs-next").textContent=inch(total("will",b=>6>b.n));
-const box=$("#yvs-time"),W=box.clientWidth>=760?box.clientWidth:Math.round(box.clientWidth*bars.length/10),H=176,B=132,w=W/bars.length,top=Math.max(6,...bars.map(b=>(b.was??0)+(b.will??0)));
+const box=$("#yvs-time"),W=box.clientWidth,H=176,B=132,w=W/bars.length,top=Math.max(6,...bars.map(b=>(b.was??0)+(b.will??0)));
 const y=v=>v/top*(B-34);
-box.innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="New snow each day: measured for the past 9 days and forecast for the next 6"><path d="M0 ${B}H${W}" stroke="#d5dbe1"/>${bars.map((b,i)=>{const x=i*w+w*.18,bw=w*.64,p=y(b.was??0),q=y(b.will??0),all=(b.was??0)+(b.will??0),none=b.was==null?b.will==null:false;
+box.innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="New snow each day: measured for the last 5 days and forecast for the next 5"><path d="M0 ${B}H${W}" stroke="#d5dbe1"/>${bars.map((b,i)=>{const x=i*w+w*.18,bw=w*.64,p=y(b.was??0),q=y(b.will??0),all=(b.was??0)+(b.will??0),none=b.was==null?b.will==null:false;
 return(b.n?"":`<rect x="${i*w}" y="0" width="${w}" height="${H}" rx="8" fill="#e9eef3"/>`)+(p?`<rect x="${x}" y="${B-p}" width="${bw}" height="${p}" rx="3" fill="#1c2b38"/>`:"")+(q>.5?`<rect x="${x}" y="${B-p-q}" width="${bw}" height="${q}" rx="3" fill="#1f6fb5"/>`:"")+`<text class="v" x="${x+bw/2}" y="${B-p-q-7}">${none?"–":inch(all)}</text><text class="n" x="${x+bw/2}" y="${B+20}">${b.n?day(b.k,{weekday:"short"}):"Today"}</text><text x="${x+bw/2}" y="${B+37}">${day(b.k,{month:"numeric",day:"numeric"})}</text>`}).join("")}</svg>`;
-box.scrollLeft=5*w;
-const lead=$("#yvs-lead"),big=bars.filter(b=>b.will!=null),i=big.findIndex(b=>b.will>=.95);if(!big.length){lead.textContent="The snow forecast didn't load. Try again in a minute.";return}
+const lead=$("#yvs-lead"),big=seven.filter(b=>b.will!=null),i=big.findIndex(b=>b.will>=.95);if(!big.length){lead.textContent="The snow forecast didn't load. Try again in a minute.";return}
 const say=b=>b.n===0?"today":day(b.k,{weekday:"long"});if(0>i){lead.innerHTML=`<b>No real snow in sight.</b> Less than an inch a day expected through ${say(big.at(-1))}.`;return}
 let j=i;while(big[j+1]?.will>=.5)j++;const amount=big.slice(i,j+1).reduce((v,b)=>v+b.will,0);
 lead.innerHTML=`<b>Next snow: ${say(big[i])}${j>i?" to "+say(big[j]):""}.</b> About ${inch(amount).replace('"',amount>=1.5?" inches":" inch")} on the upper mountain.`}
