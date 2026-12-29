@@ -1,157 +1,161 @@
 {
- "issued": "2026-12-29T02:18:26Z",
+ "issued": "2026-12-29T07:45:27Z",
  "towns": {
   "steamboat": [
    {
-    "day": "2026-12-28",
-    "high": 32,
-    "high_miss": 2.3
-   },
-   {
     "day": "2026-12-29",
-    "low": 13,
+    "low": 14,
     "low_miss": 4.0,
     "high": 36,
     "high_miss": 2.3
    },
    {
     "day": "2026-12-30",
-    "low": 13,
+    "low": 14,
     "low_miss": 4.0,
-    "high": 37,
-    "high_miss": 2.5
+    "high": 38,
+    "high_miss": 2.3
    },
    {
     "day": "2026-12-31",
-    "low": 22,
+    "low": 23,
     "low_miss": 4.0,
-    "high": 42,
-    "high_miss": 2.9
+    "high": 41,
+    "high_miss": 2.5
    },
    {
     "day": "2027-01-01",
     "low": 23,
-    "low_miss": 4.2,
-    "high": 45,
-    "high_miss": 3.1
+    "low_miss": 4.0,
+    "high": 44,
+    "high_miss": 2.8
    },
    {
     "day": "2027-01-02",
     "low": 27,
-    "low_miss": 4.4,
+    "low_miss": 4.2,
     "high": 44,
-    "high_miss": 3.2
+    "high_miss": 3.0
    },
    {
     "day": "2027-01-03",
     "low": 24,
-    "low_miss": 4.7,
-    "high": 32,
-    "high_miss": 3.7
+    "low_miss": 4.4,
+    "high": 33,
+    "high_miss": 3.2
    },
    {
     "day": "2027-01-04",
     "low": 17,
-    "low_miss": 5.8,
-    "high": 35,
-    "high_miss": 4.0
+    "low_miss": 4.7,
+    "high": 34,
+    "high_miss": 3.7
    },
    {
     "day": "2027-01-05",
-    "low": 19,
-    "low_miss": 5.4,
-    "high": 34,
-    "high_miss": 4.4
+    "low": 18,
+    "low_miss": 5.8,
+    "high": 32,
+    "high_miss": 4.0
    },
    {
     "day": "2027-01-06",
-    "low": 18,
-    "low_miss": 5.3,
-    "high": 37,
-    "high_miss": 4.9
+    "low": 15,
+    "low_miss": 5.4,
+    "high": 35,
+    "high_miss": 4.3
    },
    {
     "day": "2027-01-07",
-    "low": 20,
-    "low_miss": 7.0,
+    "low": 21,
+    "low_miss": 5.3,
     "high": 38,
+    "high_miss": 4.8
+   },
+   {
+    "day": "2027-01-08",
+    "low": 21,
+    "low_miss": 7.0,
+    "high": 34,
     "high_miss": 5.1
    }
   ],
   "hayden": [
    {
-    "day": "2026-12-28",
-    "high": 32,
-    "high_miss": 2.2
-   },
-   {
     "day": "2026-12-29",
-    "low": 14,
+    "low": 15,
     "low_miss": 2.4,
     "high": 36,
     "high_miss": 2.2
    },
    {
     "day": "2026-12-30",
-    "low": 13,
-    "low_miss": 2.6,
-    "high": 38,
-    "high_miss": 2.4
+    "low": 14,
+    "low_miss": 2.4,
+    "high": 39,
+    "high_miss": 2.2
    },
    {
     "day": "2026-12-31",
     "low": 25,
     "low_miss": 2.6,
     "high": 42,
-    "high_miss": 2.6
+    "high_miss": 2.4
    },
    {
     "day": "2027-01-01",
-    "low": 25,
-    "low_miss": 3.0,
+    "low": 26,
+    "low_miss": 2.6,
     "high": 45,
-    "high_miss": 3.0
+    "high_miss": 2.6
    },
    {
     "day": "2027-01-02",
-    "low": 28,
-    "low_miss": 3.2,
-    "high": 44,
-    "high_miss": 3.3
+    "low": 29,
+    "low_miss": 3.0,
+    "high": 43,
+    "high_miss": 2.9
    },
    {
     "day": "2027-01-03",
     "low": 28,
-    "low_miss": 3.8,
+    "low_miss": 3.2,
     "high": 36,
-    "high_miss": 3.8
+    "high_miss": 3.3
    },
    {
     "day": "2027-01-04",
-    "low": 17,
-    "low_miss": 4.7,
-    "high": 36,
-    "high_miss": 3.9
+    "low": 18,
+    "low_miss": 3.8,
+    "high": 35,
+    "high_miss": 3.8
    },
    {
     "day": "2027-01-05",
-    "low": 22,
-    "low_miss": 5.2,
-    "high": 37,
-    "high_miss": 4.3
+    "low": 23,
+    "low_miss": 4.7,
+    "high": 35,
+    "high_miss": 3.8
    },
    {
     "day": "2027-01-06",
-    "low": 19,
-    "low_miss": 4.9,
-    "high": 37,
-    "high_miss": 4.6
+    "low": 17,
+    "low_miss": 5.2,
+    "high": 35,
+    "high_miss": 4.2
    },
    {
     "day": "2027-01-07",
-    "low": 21,
+    "low": 22,
+    "low_miss": 4.9,
+    "high": 40,
+    "high_miss": 4.5
+   },
+   {
+    "day": "2027-01-08",
+    "low": 23,
     "low_miss": 6.2,
-    "high": 39,
+    "high": 35,
     "high_miss": 5.0
    }
   ]
