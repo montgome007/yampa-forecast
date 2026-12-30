@@ -3,3 +3,11 @@ day,place,what,days_ahead,forecast,predicted,actual,miss,issued_utc
 2026-12-29,buffalo_pass,water_in,1,nws,0.00,0.10,-0.10,2026-12-28T07:41Z
 2026-12-29,rabbit_ears,snow_in,1,nws,0.00,0.00,+0.00,2026-12-28T07:41Z
 2026-12-29,rabbit_ears,water_in,1,nws,0.00,0.10,-0.10,2026-12-28T07:41Z
+2026-12-30,buffalo_pass,snow_in,1,nws,0.00,0.00,+0.00,2026-12-29T10:01Z
+2026-12-30,buffalo_pass,snow_in,2,nws,0.00,0.00,+0.00,2026-12-28T07:41Z
+2026-12-30,buffalo_pass,water_in,1,nws,0.00,0.00,+0.00,2026-12-29T10:01Z
+2026-12-30,buffalo_pass,water_in,2,nws,0.00,0.00,+0.00,2026-12-28T07:41Z
+2026-12-30,rabbit_ears,snow_in,1,nws,0.00,0.00,+0.00,2026-12-29T10:01Z
+2026-12-30,rabbit_ears,snow_in,2,nws,0.00,0.00,+0.00,2026-12-28T07:41Z
+2026-12-30,rabbit_ears,water_in,1,nws,0.00,0.00,+0.00,2026-12-29T10:01Z
+2026-12-30,rabbit_ears,water_in,2,nws,0.00,0.00,+0.00,2026-12-28T07:41Z
