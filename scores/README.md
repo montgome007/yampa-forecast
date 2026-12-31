@@ -6,25 +6,25 @@ Average miss in °F, lower is better. The number of predictions is in brackets; 
 
 | Forecast | 1 day ahead | 2-3 days ahead | 4-7 days ahead | 8-10 days ahead | Runs warm or cold |
 |---|---|---|---|---|---|
-| **Our forecast** | 3.7 (3) | 4.6 (1) | - | - | -2.0 |
-| National Weather Service | 6.5 (5) | 5.7 (2) | - | - | -1.3 |
-| US model (GFS) | 9.6 (5) | 7.6 (2) | - | - | +8.0 |
-| European model (ECMWF) | 7.9 (5) | 8.0 (2) | - | - | -2.3 |
-| German model (ICON) | 5.2 (5) | 3.2 (2) | - | - | +2.8 |
-| Canadian model (GEM) | 4.7 (5) | 4.5 (2) | - | - | +0.6 |
-| Average of the models | 5.5 (5) | 5.8 (2) | - | - | +2.3 |
-| US blend (NBM) | 4.3 (3) | 6.1 (1) | - | - | -2.8 |
+| **Our forecast** | 2.8 (4) | 2.1 (3) | - | - | -1.4 |
+| National Weather Service | 6.0 (6) | 6.1 (4) | - | - | -2.6 |
+| US model (GFS) | 9.4 (6) | 5.9 (4) | - | - | +5.6 |
+| European model (ECMWF) | 8.0 (6) | 7.9 (4) | - | - | -4.0 |
+| German model (ICON) | 4.4 (6) | 2.5 (4) | - | - | +2.1 |
+| Canadian model (GEM) | 4.2 (6) | 4.0 (4) | - | - | -0.4 |
+| Average of the models | 4.7 (6) | 4.8 (4) | - | - | +0.8 |
+| US blend (NBM) | 3.5 (4) | 3.2 (3) | - | - | -2.3 |
 
 ## Daytime high
 
 | Forecast | 1 day ahead | 2-3 days ahead | 4-7 days ahead | 8-10 days ahead | Runs warm or cold |
 |---|---|---|---|---|---|
-| **Our forecast** | 2.4 (4) | 3.2 (2) | - | - | +2.4 |
-| National Weather Service | 3.4 (6) | 5.5 (3) | - | - | +3.8 |
-| US model (GFS) | 6.2 (6) | 2.6 (3) | - | - | +4.6 |
-| European model (ECMWF) | 2.7 (6) | 3.4 (3) | - | - | +2.1 |
-| German model (ICON) | 3.2 (6) | 4.8 (3) | - | - | +2.9 |
-| Canadian model (GEM) | 3.2 (6) | 2.5 (3) | - | - | +2.0 |
-| Average of the models | 3.3 (6) | 3.1 (3) | - | - | +2.9 |
-| US blend (NBM) | 2.9 (4) | 3.2 (2) | - | - | +2.9 |
+| **Our forecast** | 2.6 (6) | 3.2 (6) | - | - | +0.4 |
+| National Weather Service | 3.1 (9) | 3.4 (9) | - | - | +1.7 |
+| US model (GFS) | 4.9 (9) | 4.5 (9) | - | - | +0.2 |
+| European model (ECMWF) | 3.0 (9) | 3.8 (9) | - | - | -0.5 |
+| German model (ICON) | 3.1 (9) | 4.3 (9) | - | - | -0.1 |
+| Canadian model (GEM) | 3.1 (9) | 3.0 (9) | - | - | +0.3 |
+| Average of the models | 2.9 (9) | 3.6 (9) | - | - | -0.0 |
+| US blend (NBM) | 3.2 (6) | 3.4 (6) | - | - | +0.5 |
 
