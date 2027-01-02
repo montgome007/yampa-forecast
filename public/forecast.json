@@ -1,10 +1,10 @@
 {
- "issued": "2027-01-02T07:28:02Z",
+ "issued": "2027-01-02T13:17:36Z",
  "towns": {
   "steamboat": [
    {
     "day": "2027-01-02",
-    "low": 26,
+    "low": 27,
     "low_miss": 4.0,
     "high": 44,
     "high_miss": 2.3
@@ -20,12 +20,12 @@
     "day": "2027-01-04",
     "low": 15,
     "low_miss": 4.1,
-    "high": 31,
+    "high": 30,
     "high_miss": 2.5
    },
    {
     "day": "2027-01-05",
-    "low": 13,
+    "low": 12,
     "low_miss": 4.1,
     "high": 35,
     "high_miss": 2.8
@@ -46,7 +46,7 @@
    },
    {
     "day": "2027-01-08",
-    "low": 23,
+    "low": 22,
     "low_miss": 5.0,
     "high": 32,
     "high_miss": 3.6
@@ -55,26 +55,26 @@
     "day": "2027-01-09",
     "low": 15,
     "low_miss": 6.0,
-    "high": 35,
+    "high": 36,
     "high_miss": 3.9
    },
    {
     "day": "2027-01-10",
     "low": 18,
     "low_miss": 5.4,
-    "high": 37,
+    "high": 38,
     "high_miss": 4.3
    },
    {
     "day": "2027-01-11",
     "low": 16,
     "low_miss": 5.2,
-    "high": 35,
+    "high": 36,
     "high_miss": 5.0
    },
    {
     "day": "2027-01-12",
-    "low": 19,
+    "low": 20,
     "low_miss": 6.7,
     "high": 35,
     "high_miss": 5.3
@@ -104,9 +104,9 @@
    },
    {
     "day": "2027-01-05",
-    "low": 15,
+    "low": 14,
     "low_miss": 2.7,
-    "high": 38,
+    "high": 37,
     "high_miss": 2.7
    },
    {
@@ -118,21 +118,21 @@
    },
    {
     "day": "2027-01-07",
-    "low": 28,
+    "low": 27,
     "low_miss": 3.2,
-    "high": 43,
+    "high": 42,
     "high_miss": 3.4
    },
    {
     "day": "2027-01-08",
-    "low": 28,
+    "low": 26,
     "low_miss": 4.0,
     "high": 36,
     "high_miss": 3.8
    },
    {
     "day": "2027-01-09",
-    "low": 18,
+    "low": 16,
     "low_miss": 4.8,
     "high": 37,
     "high_miss": 3.8
@@ -141,19 +141,19 @@
     "day": "2027-01-10",
     "low": 20,
     "low_miss": 5.2,
-    "high": 38,
+    "high": 39,
     "high_miss": 4.2
    },
    {
     "day": "2027-01-11",
-    "low": 20,
+    "low": 19,
     "low_miss": 4.9,
     "high": 38,
     "high_miss": 4.7
    },
    {
     "day": "2027-01-12",
-    "low": 23,
+    "low": 25,
     "low_miss": 6.1,
     "high": 37,
     "high_miss": 5.2
